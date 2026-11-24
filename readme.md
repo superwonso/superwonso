@@ -34,6 +34,8 @@ Excellence Paper Prize in 한국콘텐츠학회 2026 종합학술대회 (Chairma
 
 Best Paper Award in FITAT 2026 (Future Information Technology Academy), 2026 [10]
 
+Excellence Prize in 한국콘텐츠학회 2026 캡스톤디자인 논문 경진대회 (Chairman of Korea Contents Association), 2026 [11]
+
 <details>
 <summary><b>2022 – 2025</b> (11)</summary>
 
@@ -103,6 +105,8 @@ Excellence Award in International Conference on Convergence Content 2025 (ICCC 2
 📖축산 환경에서 암모니아 농도 예측을 위한 Mamba 기반 시계열 모델 분석, Yun, __Cha__, Seong, Lim, Yoo, 한국콘텐츠학회 2026 종합학술대회, (2026) [9]
 
 📖학술 지식 네트워크에서 의미 및 시공간 특징을 활용한 연구 주제 예측 기법, Kim, __Cha__, Song, ..., Yoo, 한국콘텐츠학회 2026 종합학술대회, (2026)
+
+📖미디어 정보 조작의 사회적 영향 및 인식 분석, Yoo, Choi, __Cha<sup>Correspondence__, 한국콘텐츠학회 2026 종합학술대회, (2026) [11]
 
 📖연구자의 미래 연구 주제를 위한 GNN 기반 논문 키워드 예측 기법, __Cha<sup>p__, Kim, Song et al., 한국정보과학회 2026 한국컴퓨터종합학술대회(KCC), (2026)
 
