@@ -92,6 +92,8 @@ Excellence Award in International Conference on Convergence Content 2025 (ICCC 2
 
 📖Two papers under double-blind review (titles withheld), The Web Conference 2027 (WWW '27)
 
+📖Two papers under double-blind review (titles withheld), 31st Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD '27)
+
 # International Conference
 📖CRHGraph: Transfer-Aware and Merge-Aware CSR Reordering for Out-of-Core GPU Graph Processing, Song, __Cha<sup>p__, Lee, Bok, Yoo, FITAT 2026, Republic of Korea, (2026) [10]
   
